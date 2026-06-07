@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.docx
+*.pdf
+data/raw/*
+data/processed/*
+models/*
+assets/*
+outputs/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!assets/.gitkeep
+!outputs/.gitkeep
